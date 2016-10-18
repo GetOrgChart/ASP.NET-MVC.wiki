@@ -1,4 +1,4 @@
-
+![](http://www.getorgchart.com/images/screenshot2.png)
 
 # Introduction
 
